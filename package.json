@@ -1,0 +1,20 @@
+{
+  "name": "ainewswire",
+  "version": "1.0.0",
+  "description": "MCP server for fetching AI news headlines from curated RSS feeds",
+  "main": "index.js",
+  "bin": {
+    "ainewswire": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["mcp", "rss", "ai-news", "model-context-protocol"],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.27.1",
+    "xml2js": "^0.6.2"
+  }
+}
