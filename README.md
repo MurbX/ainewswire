@@ -62,12 +62,6 @@ Add to your Cursor MCP settings:
 }
 ```
 
-### Run directly
-
-```bash
-npx ainewswire
-```
-
 ## License
 
 ISC
